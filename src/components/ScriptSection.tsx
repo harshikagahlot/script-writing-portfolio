@@ -38,7 +38,7 @@ export function ScriptSection({
             <h2 className="text-[1.75rem] sm:text-[2.25rem] font-semibold tracking-tight leading-[1.2] text-[#111111] text-balance max-w-[26ch]">
               {SCRIPTS_INTRO.heading}
             </h2>
-            <p className="mt-4 text-[18px] sm:text-[19.5px] leading-[1.72] text-[#111111]/90 max-w-[66ch]">
+            <p className="mt-4 text-[17px] sm:text-[18px] leading-[1.7] text-[#111111]/90 max-w-[66ch]">
               {SCRIPTS_INTRO.description}
             </p>
             <p className="mt-5 text-[15px] sm:text-[15.5px] font-medium text-[#5A449E]">
@@ -85,7 +85,7 @@ export function ScriptSection({
                 <h3 className="text-[13px] sm:text-[13.5px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2">
                   {part.label}
                 </h3>
-                <p className="text-[18px] sm:text-[19.5px] leading-[1.72] text-[#111111] max-w-[66ch]">
+                <p className="text-[17px] sm:text-[18px] leading-[1.7] text-[#111111] max-w-[66ch]">
                   {part.text}
                 </p>
               </motion.div>

@@ -26,7 +26,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           </p>
         )}
         {block.text && (
-          <p className="text-[17px] sm:text-[18.5px] leading-[1.7] text-[#111111] max-w-[66ch]">
+          <p className="text-[16px] sm:text-[17px] leading-[1.68] text-[#111111] max-w-[66ch]">
             {block.text}
           </p>
         )}
@@ -47,7 +47,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
             {block.quotes.map((quote) => (
               <p
                 key={quote}
-                className="text-[18px] sm:text-[19.5px] font-semibold leading-[1.55] text-[#111111]"
+                className="text-[17px] sm:text-[18px] font-semibold leading-[1.55] text-[#111111]"
               >
                 {quote}
               </p>
@@ -55,7 +55,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           </div>
         )}
         {block.text && (
-          <p className="text-[16px] sm:text-[17px] leading-[1.68] text-[#111111]/80 max-w-[66ch]">
+          <p className="text-[15.5px] sm:text-[16px] leading-[1.66] text-[#111111]/80 max-w-[66ch]">
             {block.text}
           </p>
         )}
@@ -75,7 +75,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           {block.items?.map((item) => (
             <li
               key={item}
-              className="flex items-start gap-3 text-[17px] sm:text-[18.5px] leading-[1.68] text-[#111111]"
+              className="flex items-start gap-3 text-[16px] sm:text-[17px] leading-[1.66] text-[#111111]"
             >
               <span
                 aria-hidden="true"
@@ -101,7 +101,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           {block.items?.map((item, idx) => (
             <li
               key={item}
-              className="flex items-start gap-3.5 text-[17px] sm:text-[18.5px] leading-[1.68] text-[#111111]"
+              className="flex items-start gap-3.5 text-[16px] sm:text-[17px] leading-[1.66] text-[#111111]"
             >
               <span className="tabular-nums text-[14px] font-semibold text-[#5A449E] min-w-[22px] pt-[0.2em]">
                 {idx + 1}.
@@ -122,7 +122,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
         </p>
       )}
       {block.text && (
-        <p className="text-[17px] sm:text-[18.5px] leading-[1.7] text-[#111111]">
+        <p className="text-[16px] sm:text-[17px] leading-[1.68] text-[#111111]">
           {block.text}
         </p>
       )}
@@ -183,7 +183,7 @@ function StickyDeckCard({ card, index, total, onSelect }: StickyDeckCardProps) {
           </h3>
         </div>
 
-        <p className="text-[15.5px] sm:text-[16.5px] leading-[1.58] text-[#111111]/78">
+        <p className="text-[15px] sm:text-[15.5px] leading-[1.58] text-[#111111]/78">
           {card.preview}
         </p>
       </button>
@@ -241,7 +241,7 @@ export function YouTubeAnalysisSection() {
           <h2 className="text-[2rem] sm:text-[2.5rem] font-semibold tracking-tight text-[#111111] text-balance">
             {YOUTUBE_ANALYSIS_CONTENT.heading}
           </h2>
-          <p className="mt-3.5 text-[18px] sm:text-[19.5px] leading-[1.7] text-[#111111]/85 max-w-[66ch]">
+          <p className="mt-3.5 text-[17px] sm:text-[18px] leading-[1.68] text-[#111111]/85 max-w-[66ch]">
             {YOUTUBE_ANALYSIS_CONTENT.intro}
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
@@ -456,7 +456,7 @@ export function YouTubeAnalysisSection() {
           <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-tight text-[#111111] mb-3">
             {YOUTUBE_ANALYSIS_CONTENT.takeaway.heading}
           </h3>
-          <p className="text-[18px] sm:text-[19.5px] leading-[1.72] text-[#111111]">
+          <p className="text-[17px] sm:text-[18px] leading-[1.7] text-[#111111]">
             {YOUTUBE_ANALYSIS_CONTENT.takeaway.text}
           </p>
         </div>

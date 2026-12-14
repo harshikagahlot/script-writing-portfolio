@@ -98,7 +98,7 @@ export default function App() {
               <h1 className="text-[2.125rem] sm:text-[2.75rem] lg:text-[3.25rem] font-semibold tracking-tight leading-[1.15] text-[#111111] text-balance">
                 {HERO_CONTENT.headline}
               </h1>
-              <p className="mt-5 text-[18px] sm:text-[20px] leading-[1.68] text-[#111111]/78 max-w-[64ch]">
+              <p className="mt-5 text-[17px] sm:text-[18.5px] leading-[1.68] text-[#111111]/78 max-w-[64ch]">
                 {HERO_CONTENT.subline}
               </p>
               <div className="mt-9">
@@ -117,10 +117,10 @@ export default function App() {
           {/* 2) ABOUT (lavender background) */}
           <RevealSection id="about" background="lavender" ariaLabel="About">
             <div className="w-full">
-              <h2 className="text-[13px] sm:text-[13.5px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-5">
+              <h2 className="text-[15px] sm:text-[16px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-5">
                 About
               </h2>
-              <div className="space-y-4 text-[18px] sm:text-[19.5px] leading-[1.72] text-[#111111] max-w-[68ch]">
+              <div className="space-y-4 text-[17px] sm:text-[18px] leading-[1.7] text-[#111111] max-w-[68ch]">
                 {ABOUT_CONTENT.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
@@ -136,7 +136,7 @@ export default function App() {
                 <h3 className="text-[20px] sm:text-[22px] font-semibold text-[#111111] mb-4">
                   {ABOUT_CONTENT.processTitle}
                 </h3>
-                <div className="space-y-4 text-[17px] sm:text-[18.5px] leading-[1.7] text-[#111111]/90 max-w-[66ch]">
+                <div className="space-y-4 text-[16px] sm:text-[17px] leading-[1.68] text-[#111111]/90 max-w-[66ch]">
                   {ABOUT_CONTENT.processParagraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
@@ -183,7 +183,7 @@ export default function App() {
                       <h3 className="text-[19px] sm:text-[20px] font-semibold leading-[1.4] text-[#111111]">
                         {card.title}
                       </h3>
-                      <p className="mt-3 text-[16.5px] sm:text-[17px] leading-[1.68] text-[#111111]/82 max-w-[62ch]">
+                      <p className="mt-3 text-[15.5px] sm:text-[16px] leading-[1.66] text-[#111111]/82 max-w-[62ch]">
                         {card.description}
                       </p>
                       {card.meta && (
@@ -216,11 +216,11 @@ export default function App() {
               <h2 className="text-[2rem] sm:text-[2.5rem] font-semibold tracking-tight text-[#111111]">
                 {CONTACT_CONTENT.heading}
               </h2>
-              <p className="mt-4 text-[18px] sm:text-[19.5px] leading-[1.7] text-[#111111]">
+              <p className="mt-4 text-[17px] sm:text-[18px] leading-[1.68] text-[#111111]">
                 {CONTACT_CONTENT.text}
               </p>
 
-              <dl className="mt-8 space-y-4 text-[18px] sm:text-[19px] leading-[1.6]">
+              <dl className="mt-8 space-y-4 text-[17px] sm:text-[18px] leading-[1.6]">
                 <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3">
                   <dt className="text-[13.5px] font-semibold uppercase tracking-[0.08em] text-[#5A449E] min-w-[144px]">
                     Email
